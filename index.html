@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather App Ultra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Weather App</h1>
+
+    <!-- CSS TOGGLE -->
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="theme-toggle">
+      <span>☀️</span>
+      <span>🌙</span>
+    </label>
+  </header>
+
+  <!-- BACKGROUND ORBS -->
+  <div class="orb orb-left"></div>
+  <div class="orb orb-right"></div>
+
+  <!-- WEATHER GRID -->
+  <section class="grid">
+
+    <div class="card sunny">
+      <div class="sun"></div>
+      <h2>Mumbai</h2>
+      <p class="temp">32°C</p>
+      <span>Sunny</span>
+    </div>
+
+    <div class="card cloudy">
+      <div class="cloud"></div>
+      <h2>Bangalore</h2>
+      <p class="temp">24°C</p>
+      <span>Cloudy</span>
+    </div>
+
+    <div class="card rainy">
+      <div class="rain">
+        <i></i><i></i><i></i>
+      </div>
+      <h2>Delhi</h2>
+      <p class="temp">28°C</p>
+      <span>Rainy</span>
+    </div>
+
+    <div class="card snow">
+      <div class="snowflakes">❄ ❄ ❄</div>
+      <h2>Shimla</h2>
+      <p class="temp">5°C</p>
+      <span>Snow</span>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>
